@@ -1,0 +1,22 @@
+{
+  "_description": "Shared Vietnamese voice normalization — abbreviations and domain terms. Applied BEFORE backend-specific normalize (ElevenLabs/VieNeu). Unknown ALL-CAPS words not in this map get spelled out letter-by-letter automatically.",
+
+  "CCCD": "căn cước công dân",
+  "CMND": "chứng minh nhân dân",
+  "GPXD": "giấy phép xây dựng",
+  "PCCC": "phòng cháy chữa cháy",
+  "UBND": "ủy ban nhân dân",
+  "GCNQSDĐ": "giấy chứng nhận quyền sử dụng đất",
+  "HĐMB": "hợp đồng mua bán",
+  "TTĐC": "thỏa thuận đặt cọc",
+  "TTPC": "thỏa thuận phí chọn",
+  "BĐS": "bất động sản",
+  "CĐT": "chủ đầu tư",
+  "VAT": "thuế giá trị gia tăng",
+  "SĐT": "số điện thoại",
+  "TTTM": "trung tâm thương mại",
+  "NOXH": "nhà ở xã hội",
+  "KĐT": "khu đô thị",
+  "DVKH": "dịch vụ khách hàng",
+  "CSBH": "chính sách bán hàng"
+}

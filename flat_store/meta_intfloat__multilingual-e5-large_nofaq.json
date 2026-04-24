@@ -1,0 +1,11 @@
+{
+  "count": 3711,
+  "model": "intfloat/multilingual-e5-large",
+  "chunk_ids_sample": [
+    "chunk-de82a92765e332a54b4c3dd0e88f1968",
+    "chunk-81eacc350dc27f01b579f4126a5ceb54",
+    "chunk-66019ff8bde8d772f7b1803a3ee57908",
+    "chunk-81b77bdfcc9014471e8d12d28b28d48a",
+    "chunk-47444dd022bcc936d1bf46bf080deea4"
+  ]
+}

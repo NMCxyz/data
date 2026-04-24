@@ -1,0 +1,562 @@
+[
+  {
+    "id": "slc_001",
+    "project": "SLC",
+    "category": "Chủ đầu tư",
+    "question": "Dự án do ai làm chủ đầu tư",
+    "answer": "Công ty Cổ phần Phát triển Đầu tư - Xây dựng Bách Giang - DCI\n"
+  },
+  {
+    "id": "slc_002",
+    "project": "SLC",
+    "category": "Chủ đầu tư",
+    "question": "Tên pháp lý và tên thương mại của Dự án là gì?\n\n\nDự án đã được cấp giấy phép xây dựng vào thời điểm nào?",
+    "answer": "Tên Pháp lý: Khu A - Khu Đô thị phía Đông huyện Văn Giang (Khu đô thị Modus)\n Tên thương mại: Sunshine Legend City\n GPXD Hạ tầng kỹ thuật: 14/02/2025\n"
+  },
+  {
+    "id": "slc_003",
+    "project": "SLC",
+    "category": "Chủ đầu tư",
+    "question": "Dự án đã có quy hoạch 1/500",
+    "answer": "Đã có quy hoạch 1/500\n"
+  },
+  {
+    "id": "slc_004",
+    "project": "SLC",
+    "category": "Chủ đầu tư",
+    "question": "Số đỏ do ai cấp?",
+    "answer": "Sở Tài Nguyên Môi Trường Hà Nội cấp\n"
+  },
+  {
+    "id": "slc_005",
+    "project": "SLC",
+    "category": "Chủ đầu tư",
+    "question": "Khi nào nhận hồ sơ làm sổ đỏ? Thời gian nhận số?",
+    "answer": "Khi nhận thông báo của CĐT khách hàng sẽ làm hồ sơ làm Số Đó.\n Thời gian nhận số từ 06 tháng đến 1 năm khi khách hàng hoàn thiện hồ sơ làm số.\n"
+  },
+  {
+    "id": "slc_006",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Người nước ngoài có được sở hữu không? Nếu có, theo hình thức nào?",
+    "answer": "Hiện tại chưa có VB chấp thuận bán cho NNN của SXD\n Theo quy định tại Khoản 2 Điều 5 Nghị định số 95/2024/NĐ-CP ngày 24/7/2024\n của Chính phủ: Đối với một tòa nhà chung cư (kể cả nhà chung cư được xây dựng\n có mục đích sử dụng hỗn hợp) thì tổ chức, cá nhân nước ngoài được sở hữu tối đa\n 30% tổng số căn hộ có mục đích để ở của tòa nhà đỏ. Trường hợp tỏa nhà chung\n cư có nhiều đơn nguyên hoặc nhiều khối nhà cùng chung khối để thì tổ chức, cá\n nhân nước ngoài chỉ được sở hữu tối đa 30% tổng số căn hộ có mục đích để ở của\n mỗi đơn nguyên, mỗi khối nhà.\n"
+  },
+  {
+    "id": "slc_007",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Nội dung sở hữu ghi trên sổ đỏ là gì?",
+    "answer": "Nội dung ghi trên sổ đó là:\n Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và các tài sản gắn\n liền với đất\n"
+  },
+  {
+    "id": "slc_008",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Công Ty có được đứng ra mua Shophouse/BT/căn hộ không?",
+    "answer": "Công Ty có được phép mua (Trường hợp cụ thể theo luật nhà ở 2014 quy\n định).\n"
+  },
+  {
+    "id": "slc_009",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": " Hợp đồng ký với ai?",
+    "answer": "HĐMB: Ký Hợp đồng mua bán trực tiếp với Chủ đầu tư\n HĐBĐ: Kỳ với Công ty Cổ phần Tập đoàn Công nghệ & Tài chính Noble X\n"
+  },
+  {
+    "id": "slc_010",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Vì trị dự ản",
+    "answer": " Xã Nghĩa Trụ, tỉnh Hưng Yên\n"
+  },
+  {
+    "id": "slc_011",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Đơn vị thi công xây dựng là ai?",
+    "answer": "Đơn vị thi công là SCG thuộc Tập đoàn Sunshine Group\n"
+  },
+  {
+    "id": "slc_012",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Đơn vị thiết kế là ai?",
+    "answer": "Đơn vị thiết kế là S-Design thuộc Tập đoàn Sunshine Group\n"
+  },
+  {
+    "id": "slc_013",
+    "project": "SLC",
+    "category": "Pháp lý",
+    "question": "Thiết kế theo xu hướng nào?",
+    "answer": "Theo phong cách hiện đại, sang trọng, phóng khoáng:\n"
+  },
+  {
+    "id": "slc_014",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "Mật độ xây dựng?",
+    "answer": "68%\n"
+  },
+  {
+    "id": "slc_015",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "KH muốn thay đổi thiết kế mặt ngoài có được không?",
+    "answer": "Không được\n"
+  },
+  {
+    "id": "slc_016",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": " KH muốn sửa chữa nhà thi có được không và cần cần những thủ tục?",
+    "answer": "| Khách hàng được phép sửa nhà trong phạm vi quy định, những sửa chữa làm ảnh\n hưởng kết cấu công trình... sẽ không được chấp nhận.\n - Khách hàng sẽ phải làm đơn sửa chữa cùng bàn về điều chỉnh và có sự đồng ý\n của Ban quản lý tòa nhà sau đó mới được phép sửa chữa\n"
+  },
+  {
+    "id": "slc_017",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "| Tên thương mại của Dự án là gì?",
+    "answer": "Sunshine Legend City\n"
+  },
+  {
+    "id": "slc_018",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "Tổng diện tích khu đất là bao nhiêu?",
+    "answer": "41.161,87 m2\n"
+  },
+  {
+    "id": "slc_019",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "Tổng số căn hộ của dự án",
+    "answer": "СТ01: 2313\n СТ02: 2316\n СТ03: 1061\n"
+  },
+  {
+    "id": "slc_020",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "Dự án có mấy tầng TMDV, chức năng của mỗi tầng?",
+    "answer": "15 tầng để thương mại dịch vụ tại mỗi tòa\n"
+  },
+  {
+    "id": "slc_021",
+    "project": "SLC",
+    "category": "Tổng quan Dự ản",
+    "question": "Dự án có mấy lối vào",
+    "answer": "Dự án có 01 công chính, 2 công phụ\n"
+  },
+  {
+    "id": "slc_022",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Sảnh TTTM có mấy sành? Trong TTTM có đi vào lối thang căn hộ được\n không?\n\n\n| Không gian lánh nạn ở tầng bao nhiêu",
+    "answer": "TTTM có 1 sảnh và trong TTTM không có lối đi vào căn hộ ở.\n\n\nTầng 19 mỗi tòa\n"
+  },
+  {
+    "id": "slc_023",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "| Trong trường hợp mất điện, dự án có hệ thống điện dự phòng của toà nhà\n không ?",
+    "answer": "Dự án có hệ thống điện dự phòng\n"
+  },
+  {
+    "id": "slc_024",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Dự án có bao nhiêu thang máy? (mỗi tòa có bao nhiêu thang máy)",
+    "answer": "CT1-CT2: 35 thang máy + 6 thang PCCC mỗi tòa\n CT3: 16 thang máy + 2 thăng PCCC\n"
+  },
+  {
+    "id": "slc_025",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Hệ thống rác thải của dự án ở đâu",
+    "answer": "Các tầng đều có phòng để rác\n"
+  },
+  {
+    "id": "slc_026",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Chiều rộng hành lang?",
+    "answer": "1.8m\n"
+  },
+  {
+    "id": "slc_027",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Hầm có quy định lối vào riêng, lối ra riêng không? Nếu có thì bố trí ở\n\n\n| những đâu",
+    "answer": "CT1-CT2: 2 lối lên/xuống hầm\n CT3: 1 lối lên/xuống hầm\n"
+  },
+  {
+    "id": "slc_028",
+    "project": "SLC",
+    "category": "Thông tin chi tiết dự án",
+    "question": "Chiều cao căn hộ bao nhiêu",
+    "answer": "3,6 m\n"
+  },
+  {
+    "id": "slc_029",
+    "project": "SLC",
+    "category": "Thông tin căn hộ",
+    "question": "Điều hoà trong căn hộ là điều hỏa gi?",
+    "answer": "Điều hòa âm trần\n"
+  },
+  {
+    "id": "slc_030",
+    "project": "SLC",
+    "category": "Thông tin căn hộ",
+    "question": "Vị trí đề cục nóng ở đâu?",
+    "answer": "Lô gia\n"
+  },
+  {
+    "id": "slc_031",
+    "project": "SLC",
+    "category": "Thông tin căn hộ",
+    "question": "Có hệ thống cứu hoả không?",
+    "answer": "Dự án có hệ thống cứu hỏa đảm bảo theo quy định\n"
+  },
+  {
+    "id": "slc_032",
+    "project": "SLC",
+    "category": "Tiện ích",
+    "question": "Không phải cư dân có được sử dụng bể bơi và các tiện ích nội khu khác?",
+    "answer": "Theo quy định của đơn vị vận hành\n"
+  },
+  {
+    "id": "slc_033",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Quy trình thủ tục mua bán tại DA như thế nào?",
+    "answer": "Khách hàng ký HĐBĐ với Cổ phần Kinh doanh Bất động sản Noble. Khách hàng\n đặt cọc, ký HĐBĐ theo tiến độ áp dụng chỉ tiết trong chính sách bán hàng đã ban\n hành\n"
+  },
+  {
+    "id": "slc_034",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Hợp đồng ký kết hiện tại là hợp đồng gì?",
+    "answer": "Hợp đồng Bảo đảm\n"
+  },
+  {
+    "id": "slc_035",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Trường hợp KH đang đổi số CCCD và KH đang làm thủ tục chuyển khẩu\n thì liệu có ảnh hưởng gì đến việc ký hợp đồng mua bán không?",
+    "answer": " Trường hợp KH mất hoặc đồi CCCD, KH vui lòng gửi bản công chứng CCCD\n mới nhất kèm công văn đề nghị thay đổi thông tin cá nhân của khách hàng để\n chúng tôi thực hiện đối chiếu và điểu chỉnh.\n • Trường hợp KH đang làm thủ tục chuyển khẩu, KH phải có giấy tạm trú tạm\n vắng. Kèm theo giấy xác nhận thông tin chuyển khẩu, hẹn ngày nộp 2 bản sao\n công chứng Hộ khẩu cho CĐT\n"
+  },
+  {
+    "id": "slc_036",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "KH đã nộp tiền và ký hợp đồng Đảm bảo nhưng nay vì hoàn cảnh gia đình\n không còn nhu cầu mua nữa thì trong trường hợp này giải quyết thế nào?",
+    "answer": ""
+  },
+  {
+    "id": "slc_037",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Giấy tờ KH cần chuẩn bị để chuyển lên Chủ đầu tư để ký TTĐC bao gồm\n\n\nnhững gì?",
+    "answer": "Đối với khách hàng là cá nhân Việt Nam:\n HC/CCCD còn hiệu lực\n • Đối với khách hàng là tổ chức:\n HC/CCCD còn hiệu lực của người đại diện\n"
+  },
+  {
+    "id": "slc_038",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Giấy tờ KH cần chuẩn bị để chuyển lên Chủ đầu tư để ký HĐMB bao gồm\n những gì? Cần chuyển lên trước bao nhiêu ngày?",
+    "answer": " Đối với khách hàng là cá nhân Việt Nam:\n 1. HC/CCCD còn hiệu lực\n 2. Số Hô khẩu\n 3. Giấy ủy quyền công chứng (nếu có)\n 4. Trường hợp là vợ chồng hoặc được hướng chính sách chiết khẩu theo mối quan\n hệ cung cấp:\n Đăng kí kết hôn giấy tờ chứng minh mối quan hệ quan hệ (Giấy khai sinh, xác\n nhận mối quan hệ\n của cơ quan có thẩm quyền...)\n • Đối với khách hàng là cả nhân Nước ngoài:\n 1. Passport và thị thực còn hiệu lực.\n 2. Giấy ủy quyền công chứng (nếu có)\n 3. Trường hợp là vợ chồng hoặc được hướng chính sách chiết khẩu theo mối quan\n cung cấp:\n Giấy tờ chứng minh mối quan hệ quan hệ của nước sở tại đã làm thủ tục Hợp\n pháp\n hóa lãnh sự.\n • Đối với khách hàng là tổ chức:\n 1. Giấy chứng nhận đăng ký doanh nghiệp\n 2. Giấy chứng nhận đầu tư (nếu doanh nghiệp có vốn đầu tư nước ngoài)\n 3. HC/CCCD người đại diện\n4. Giấy ủy quyền (nếu có)\n5. Điều lệ công ty\n • Và các giấy tờ liên quan khác (nếu có)\n • Bộ phận thủ tục sẽ hỗ trợ giải đáp các công tác liên quan đến văn\n Bộ phận thủ tục\n sẽ hỗ trợ giải đáp các công tác liên quan đến văn bản giấy tờ.\n và bản gốc đối chiếu và cần chuyển bản mềm trước 01 ngày làm việc\n\n\nbản giấy tờ\n"
+  },
+  {
+    "id": "slc_039",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "| Khách hàng nộp tiền đặt cọc chưa vào HĐBĐ có được đổi tên không?",
+    "answer": "Khách hàng có thể được đổi tên tuy nhiên phải có phê duyệt từ CĐT\n"
+  },
+  {
+    "id": "slc_040",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Trường hợp Khách hàng đang đồi số CMND liệu có ảnh hưởng gi sau này\n khi làm thủ tục cấp Giấy chứng nhận quyền sở hữu nhà hay không?",
+    "answer": "Không ảnh hưởng. Trong quá trình thực hiện hợp đồng, nếu KH thay đổi bất\n kỳ thông tin nào vui lòng thông báo tới phòng CSKH để được hỗ trợ, cập\n nhật thay đổi thông tin.\n"
+  },
+  {
+    "id": "slc_041",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Khách hàng phải nộp các loại thuế, phí, lệ phí nào để làm thủ tục cấp Giấy\n | chứng nhận",
+    "answer": "Thuế phí làm thủ tục Giấy chứng nhận theo quy định Pháp luật VN\n"
+  },
+  {
+    "id": "slc_042",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Chủ đầu tư có thu phí chuyên nhượng HĐBĐ",
+    "answer": "| Được chuyển nhượng HĐBĐ theo quy định của NobleX\n"
+  },
+  {
+    "id": "slc_043",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Sau khi đóng tiền, khách hàng nhận được giấy tờ gì đảm bảo về việc đã\n hoàn thành nghĩa vụ đóng tiền?",
+    "answer": "Sau khi KH đóng tiền sẽ nhận được 01 bản xác nhận tổng số tiền KH đã dòng đến\n thời điểm làm XN, Xác nhận sẽ được chuyển cho KH cùng với HĐMB hoặc KH\n có thể nhận XN thanh toán tại phòng KT bán hàng\n"
+  },
+  {
+    "id": "slc_044",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Sau khi đóng tiền bao lâu thì nhận được bộ HĐBĐ đầy đủ dấu và chữ ký\n của CĐT?",
+    "answer": "Khách hàng đã hoàn thành NVTC và ký xong TTĐC/HĐBĐ các hồ sơ liên quan\n theo quy định của Chủ đầu tư thì thời gian khách hàng nhận lại bộ hồ sơ đã có chữ\n ký/đóng dấu là:\n - Đối với HĐBĐ: 07 ngày làm việc kể từ ngày khách hàng ký hồ sơ\n"
+  },
+  {
+    "id": "slc_045",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "| Khách hàng cần thông báo trước thời gian ki HĐBĐ bao lâu để hẹn lịch?\n Có thể làm thủ tục ngoài giờ/T7/ Chủ Nhật không?\n Trường hợp KH muốn đặt cọc/ thanh toán bằng tiền mặt thì ai hỗ trợ thu\n hộ\n  KH muốn được xem trước bộ hồ sơ trước khi ký chính thức thì liên hệ với\n ai, thủ tục như thế nào?",
+    "answer": "Khách hàng sẽ đặt lịch ký HĐBĐ thông qua cân bộ kinh doanh để book ký HĐBĐ\n chuyển qua Phòng thủ tục - Trung tâm DVKH tối thiểu 01 ngày trước thời điểm ký\n kết để đảm bảo công tác chuẩn bị HĐBĐ\n\n\n| Thời gian làm việc theo quy định của công ty như sau:\n - Thời gian: Từ thứ 2 đến hết sáng thứ 7 (8h00-17h00 các ngày từ thứ 2 đến thứ\n 16, 8h00 – 12h00 ngày thứ 7);\n Theo điều 48 luật KD BĐS thì tiền thanh toán mua căn hộ phải được thanh toán\n qua tổ chức tín dụng.\n Mẫu TTĐC/HĐBĐ và các hồ sơ kèm HĐBĐ được phê duyệt áp dụng cho dự án.\n Ban Kinh Doanh Noble gửi mẫu cho Đại lý cán bộ kinh doanh để nắm thông tin, tư\n vấn, hỗ trợ khách hàng có thể xem trước toàn bộ mẫu biểu trước khi tiến hành ký\n kết Hợp đồng chính thức.\n"
+  },
+  {
+    "id": "slc_046",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "HĐBĐ có cần ký công chúng không?",
+    "answer": "| Không\n HĐBĐ cần có chữ ký của Bên Mua với trường hợp Bên Mua là cá nhân, khi Bên\n Mua là tổ chức cần chữ ký, đóng dấu và chữ ký đóng dầu của Bên Bản\n"
+  },
+  {
+    "id": "slc_047",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Trường hợp KH đã ki HĐBĐ mà muốn đổi căn/trả lại căn thì thủ tục như\n thế nào? KH có bị phạt gì không?",
+    "answer": "- Trường hợp khách hàng đã ký TTĐC và muốn đổi sang căn hộ khác/trả lại căn hộ\n | khách hàng làm việc với Cán bộ kinh doanh/ Phòng KD Noble để báo cáo Ban\n | lãnh đạo phương án xử lý.\n - Trường hợp khách hàng đã ký HĐBĐ và muốn đổi căn/trả lại căn: Hiện chưa có\n chủ trương cho KH đổi căn do đó KH có thể thanh lý HĐBĐ và thực Hiện các điều\n khoản phạt trong HĐBĐ và chuyển sang mua căn khác\n"
+  },
+  {
+    "id": "slc_048",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Khi ký VBTT, KH dự định vay vốn ngân hàng có HTLS. Nhưng sau đô, do\n đã thu xếp được tài chính, KH sử dụng hoàn toàn vốn tự có thì có được\n hưởng CS chiết khẩu theo phương án không vay vốn không? Thủ tục như\n thế nào?",
+    "answer": "Căn cứ theo CSBH đã ban hành mà căn hộ được áp dụng, khi khách hàng thay đổi\n phương thức thanh toán tử vay vốn ngân hàng sang thanh toán bằng vốn tự có cản\n bộ kinh doanh Phòng Kinh Doanh Noble tiếp nhận đề nghị của khách hàng căn cứ\n theo CSBH đã ban hành có quy định này để phản hồi khách hàng hoặc báo cáo Ban\n Lãnh Đạo phương án xử lý\n"
+  },
+  {
+    "id": "slc_049",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Trước mỗi kỳ thanh toán, KH có nhận được thông báo thanh toán không?\n Nếu có thì nhận được trước bao lâu?",
+    "answer": "- Trước mỗi kỳ thanh toàn bộ phận kế toán, công nợ sẽ gửi thông báo thanh toán\n tiền tới khách hàng theo hình thức gửi email/ bán cứng thông báo/ SMS nhắc nợ.\n Tuy nhiên thông báo gửi trước bao nhiêu ngày sẽ phụ thuộc vào CSBH mà căn hộ\n được áp dụng.\n Lưu ý: Thanh toán đầy đủ và đúng hạn số tiền mua Căn Hộ và Kinh Phí Bảo Tri\n không phụ thuộc vào việc có hay không có thông báo thanh toán của Bên Bán\n"
+  },
+  {
+    "id": "slc_050",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Đầu mối liên lạc với DVKH",
+    "answer": "Số tổng đài Trung tâm DVKH: 0247.303.7999\n"
+  },
+  {
+    "id": "slc_051",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Quy trình cho các khách hàng vay vốn NH: Thời gian nhận - trả HĐ 3 bên",
+    "answer": "Trường hợp bộ hồ sơ vay vốn, hợp đồng 3 bên đã đầy đủ, đạt yêu cầu và nộp đúng\n thời hạn theo thông báo, Phòng công nợ - TT DVKH sẽ tiếp nhận hồ sơ và chuyển\n Ban KT soát xét sau đó trình ký Ban lãnh đạo. Thời gian thông thường trả hồ sơ là\n 05-07 ngày kể từ ngày nhận hồ sơ.\n"
+  },
+  {
+    "id": "slc_052",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "| Khách hàng cần xem hồ sơ pháp lý của DA?",
+    "answer": "Phòng Kinh Doanh Noble sẽ gửi hồ sơ pháp lý của dự án (các loại văn bản pháp lý\n được phép gửi) cho Đại lý/Đơn vị kinh doanh để tư vấn, hỗ trợ khách hàng xem\n trước khi kỳ.\n"
+  },
+  {
+    "id": "slc_053",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Phải đóng những loại phi gì khi mua nhà?",
+    "answer": "| KH đóng phí dịch vụ theo quy định trong HĐMB với CĐT khi mua nhà\n"
+  },
+  {
+    "id": "slc_054",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Thủ tục vay ngân hàng như thế nào?",
+    "answer": "Theo chính sách bán hàng tại thời điểm mua bán\n"
+  },
+  {
+    "id": "slc_055",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Thời hạn vay tối đa là bao nhiêu? Hạn mức cho vay bao nhiêu?",
+    "answer": "Theo chỉnh sách bán hàng tại thời điểm mua bản\n"
+  },
+  {
+    "id": "slc_056",
+    "project": "SLC",
+    "category": "Thủ tục",
+    "question": "Nếu KH chọn vay vốn của ngân hàng khách NG CĐ Tchỉ định thì có được.\n | hưởng chương trình lãi suất ko?",
+    "answer": "Nếu KH chọn vay vốn của ngân hàng khác thì không được hưởng chương trình hỗ\n trợ lãi suất của CĐT\n"
+  },
+  {
+    "id": "slc_057",
+    "project": "SLC",
+    "category": "Tiến độ thanh toán/CSBH",
+    "question": "| Khách hàng muốn vay ngân hàng khác có được CĐT hỗ trợ hồ sơ thủ tục\n không?",
+    "answer": "CĐT không hỗ trợ ngoài Ngân hàng cho vay theo chỉ định của CĐT đưa ra\n"
+  },
+  {
+    "id": "slc_058",
+    "project": "SLC",
+    "category": "Tiến độ thanh toán/CSBH",
+    "question": "| Khách hàng người nước ngoài có vay được ngân hàng không? Điều kiện\n vay như nào?",
+    "answer": "KH người nước ngoài hiện tại chưa làm được thủ tục vay vốn ngân hàng\n"
+  },
+  {
+    "id": "slc_059",
+    "project": "SLC",
+    "category": "Tiến độ thanh toán/CSBH",
+    "question": "Nếu thanh toán sớm thì được chiết khẩu bao nhiêu?\n\n\n Dự kiến bao giờ sẽ bàn giao nhà cho khách hàng ",
+    "answer": "Theo chính sách bán hàng tại thời điểm mua bản, dành cho khách hàng thanh toán\n sớm GTHĐ trại thời điểm ký HĐMB\n Dự kiến Q1/2028\n"
+  },
+  {
+    "id": "slc_060",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "Hiện tại đã xây được đền đâu?",
+    "answer": "| Dự án đang hoàn thiện các hồ sơ về pháp lý\n"
+  },
+  {
+    "id": "slc_061",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "| Hình thức bàn giao căn hộ? (full nội thất hay bàn giao cơ bản)",
+    "answer": "Bàn giao hoàn thiện, đầy đủ trang thiết bị nội thất gắn tường (Chi tiết trong bảng\n nguyên vật liệu bàn giao)\n"
+  },
+  {
+    "id": "slc_062",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "Điều kiện bàn giao là gì?",
+    "answer": "Khách hàng thực hiện đầy đủ nghĩa vụ trong HĐMB với CĐT và dự án đủ điều\n kiện bản giao\n"
+  },
+  {
+    "id": "slc_063",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "Thời hạn bảo hành của Chủ đầu tư đổi với căn hộ của khách hàng là bao\n lâu?",
+    "answer": "Bảo hành nhà ở được thực hiện theo quy định của pháp luật về xây dựng và\n quy định tại Điều 9 của Hợp đồng: Đối với phần kết cầu là 60 tháng tính từ\n ngày Bên Bán ký biên bản nghiệm thu đưa nhà ở vào sử dụng.\n"
+  },
+  {
+    "id": "slc_064",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "Đơn vị quản lý sau khi bản giao\n Phí dịch vụ dự kiến là bao nhiêu? Có VAT hay chưa VAT? Bao gồm những.\n gi",
+    "answer": "S-Service\n\n\n Chưa có chủ trương\n"
+  },
+  {
+    "id": "slc_065",
+    "project": "SLC",
+    "category": "Tiến độ xây dựng",
+    "question": "Khách hàng có được nhận bàn giao thô không?",
+    "answer": "Khách hàng không được nhận bàn giao thô.\n"
+  },
+  {
+    "id": "slc_066",
+    "project": "SLC",
+    "category": "Bàn giao",
+    "question": "\n\n KH muốn sửa chữa nhà thì có được không và cần cần những thủ tục?",
+    "answer": "Khách hàng có thể thiết kế nhà theo mong muốn trong phạm vi cho phép của Chủ\n | đầu tư nhưng không thay đổi ảnh hưởng đến kết cấu của tòa nhà\n Trong trường hợp KH muốn sửa chữa, cải tạo, thi công thay đổi thiết kế xây dựng\n Căn hộ sẽ phải nộp đơn yêu cầu thay đổi thiết kế xây dựng (kèm theo bản vẽ thiết\n kế xây dựng) tới CĐT xem xét và phê chuẩn.\n"
+  },
+  {
+    "id": "slc_067",
+    "project": "SLC",
+    "category": "Bàn giao",
+    "question": "Khi bàn giao căn hộ chủ đầu tư đo lại diện tích như thế nào?\n\n\n| Nếu khách hàng muốn thay đổi nội thất của chủ đầu tư thì có được hỗ trợ\n không \n\n\nKH được miễn phí DV bao nhiêu năm?\n\n\n| Ngoài phí Dịch vụ quản lý KH có phải đóng thêm các khoản phí nào khác\n không?\n\n\nGiả điện nước được tính như thế nào?\n\n\nGiá dịch vụ gửi xe máy, ô tô là bao nhiêu tiền một tháng?\n\n\nCác tiện ích mà cư dân được sử dụng miễn phí, và những tiện ích tỉnh phí\n thì có bảng giá phí cụ thể không? Tiện ích chung có cho bạn bè, người thân\n sử dụng không? Người ngoài có được vào sử dụng không?",
+    "answer": "| Thông thường như các dự án trước đã thực hiện, Biên bản bàn giao căn hộ sẽ ghi\n nhận theo số liệu diện tích đã được xác nhận bởi đơn vị thứ 3 có chức năng đo đạc.\n Trong trường hợp KH muốn đo lại diện tích, thì KH có quyền yêu cầu bên thứ ba\n (là một đơn vị tư vấn có chức năng đo đạc độc lập) cùng đại diện của Bên Bán xác\n | định Diện Tích Sử Dụng Căn Hộ thực tế với chi phí đo đạc do Bên Mua chịu và tự\n thanh toàn với bên thứ ba.\n\n\nCĐT không hỗ trợ\n\n\nTùy theo CSBH từng thời điểm\n\n\nNgoài phí dịch vụ quản lý hàng tháng, khách hàng sẽ không phải trả thêm một\n khoản phí nào khác trừ khi khách hàng sử dụng thêm dịch vụ của bên thứ ba như\n điện, nước, TH cáp, internet, xe đưa đón, bể bơi, đặt tiệc...\n\n\nTheo quy định nhà nước\n\n\nChưa có chủ trương PD\n\n\nCác tiện ích cung cấp cho Cư dân bao gồm tỉnh phí và không tỉnh phỉ sẽ được\n CĐT/BQLTN thông báo tới Quý Cư dân tùy từng thời điểm. Để đảm bảo tuổi thọ,\n tình trạng hoạt động của các trang thiết bị, tiện ích, các tiện ích chung chỉ phục vụ\n cho Khách hàng là Cư dân tại Dự án.\n"
+  },
+  {
+    "id": "slc_068",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Cách thức quản lý an ninh? Hệ thống an ninh gồm bao nhiêu lớp, được bổ\n tri ntn?",
+    "answer": "Về an ninh tại Tòa nhà sẽ được CĐT/BQLTN bố trị, cung cấp dịch vụ an ninh\n 24/7, nhân sự an ninh trực các vị trí trọng yếu 24/24 đảm bảo công tác kiểm soát an\n toàn đối với Cư dân Khách hàng tại Dự án. An ninh trong toà nhà sẽ giảm sát bởi\n hệ thống camera đặt ở các vị trì hợp lý và nhân sự sẽ đi tuần tra các khu vực theo\n kế hoạch từ BOL TN.\n"
+  },
+  {
+    "id": "slc_069",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "| Ranh giới giáp dân cư, CĐT có giải pháp đảm bảo an ninh vs sự riêng tư?\n\n\nCách thu gom và xử lý rác thải như thế nào?",
+    "answer": "Dự án được CĐT/BQLTN bố trí, cung cấp dịch vụ an ninh 24/7 đảm bảo công tác\n kiểm soát an toàn đối với Cư dân Khách hàng tại Dự án.\n BQLTN thu gom rác định kỳ theo ngày. Công tác vệ sinh sẽ được đảm bảo trong\n suốt quá trình thu gom, vận chuyển rác để đảm bảo môi trường nhất cho cư dân.\n"
+  },
+  {
+    "id": "slc_070",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Khi cư dân có nhu cầu thi công, sửa chữa lại thì cách thức thông báo, đăng\n ký với BQL như thế nào?",
+    "answer": " Sau khi nhận bàn giao, nếu anh/chị có nhu cầu sửa chữa căn hộ, vui lòng liên hệ\n với BQLTN để được cung cấp thông tin và hướng dẫn thủ tục đăng ký Thi công\n Căn hộ\n"
+  },
+  {
+    "id": "slc_071",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Hầm gửi xe có thông các tòa không?",
+    "answer": "Không, hầm gửi xe riêng biệt từng tòa\n"
+  },
+  {
+    "id": "slc_072",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Chỗ để xe của cư dân có để riêng với xe những người không phải cư dân\n không? Nếu bạn bè của cư dân đến thì để đâu?",
+    "answer": "Hầm để xe được kiểm soát 24/7 và được BQLTN bổ trí các khu vực để xe đảm bảo\n an toàn, thuận tiện sử dụng cho Cư dân tại Tòa nhà\n"
+  },
+  {
+    "id": "slc_073",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "KH có được đăng ký lựa chọn ở đậu xe cổ định không hay trồng chỗ nào thì\n đâu vào ô đó?",
+    "answer": "Khi bàn giao căn hộ CĐT sẽ thông báo cụ thể\n"
+  },
+  {
+    "id": "slc_074",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "| Trường hợp cư dân muốn thuê thêm chỗ để xe (ô tô, xe máy/xe đạp) có\n được không, thủ tục như thế nào? Trường hợp nếu hầm đã kín chỗ để xe thì\n cư dân gửi xe ở đâu?",
+    "answer": "Theo quy định về chỗ để xe dành cho Cư dân được nêu cụ thể tại HĐMB, trường\n hợp Cư dân muốn thuê thêm chỗ để xe, BQLTN sẽ cân đối dựa trên tỉnh trạng bãi\n đỗ xe tại thời điểm phát sinh.\n"
+  },
+  {
+    "id": "slc_075",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Có hệ thống nước dự trữ không?",
+    "answer": "Cô hệ thống nước dự trữ\n"
+  },
+  {
+    "id": "slc_076",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "| Trung tâm dịch vụ khách hàng có sẵn sàng phục vụ 24/7 không ",
+    "answer": "| Trung tâm dịch vụ khách hàng phục vụ 24/7\n"
+  },
+  {
+    "id": "slc_077",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "KH có được chọn các đơn vị cung cấp dịch vụ khác ngoài các đơn vị mà\n Công ty đã lựa chọn (điện thoại, internet, truyền hình cáp, gas...)?",
+    "answer": "Căn cứ theo tình hình thực tế tại thời điểm bàn giao nhà\n"
+  },
+  {
+    "id": "slc_078",
+    "project": "SLC",
+    "category": "Vận hành",
+    "question": "Lắp đặt Internet, truyền hình cáp quy định như thế nào?\n Có hệ thống camera giám sát trong khu?",
+    "answer": "Theo Quy định tòa nhà\n Dự án có hệ thống camera giám sát trong khu\n"
+  },
+  {
+    "id": "slc_079",
+    "project": "SLC",
+    "category": "Công nghệ",
+    "question": "Công nghệ do đơn vị nào phát triển",
+    "answer": "| Công nghệ do UniCloud phát triển\n"
+  },
+  {
+    "id": "slc_080",
+    "project": "SLC",
+    "category": "Công nghệ",
+    "question": "Thời gian bảo hành của thiết bị là bao nhiêu lâu\n\n\nCư dân không sử dụng công nghệ vận hành như bình thường có được\n không?",
+    "answer": "| Thời gian bảo hành theo quy định của nhà sản xuất\n\n\nCác tiện ích công nghệ ngoại khu được lắp đặt cổ định, cư dân phải thực hiện theo\n quy định của BQL, còn bên trong căn nhà thì theo ý của chủ căn hộ.\n"
+  }
+]
